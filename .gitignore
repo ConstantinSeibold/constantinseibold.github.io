@@ -16,3 +16,6 @@ assets/.DS_Store
 assets/img/.DS_Store
 /publication_list_grant.pdf
 
+
+# Overleaf CV source (git clone of Overleaf project)
+/assets/content/cv/
