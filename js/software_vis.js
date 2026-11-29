@@ -33,26 +33,39 @@ document.addEventListener('DOMContentLoaded', function () {
         const softwareCard = document.createElement('div');
         softwareCard.classList.add('card', 'card--media');
 
-        // Software Image with overlay
+        // Software Image with overlay (falls back to an icon tile when no thumbnail exists)
         const imageContainer = document.createElement('div');
         imageContainer.classList.add('card__image');
-        imageContainer.style.backgroundImage = `url('${software.software_icon}')`;
-        imageContainer.style.cursor = 'pointer';
+        if (software.software_icon) {
+            imageContainer.style.backgroundImage = `url('${software.software_icon}')`;
+        } else {
+            imageContainer.style.background = 'linear-gradient(135deg, var(--color-primary-dark), var(--color-primary))';
+            imageContainer.style.display = 'flex';
+            imageContainer.style.alignItems = 'center';
+            imageContainer.style.justifyContent = 'center';
+            imageContainer.innerHTML = `<i class="${software.fallback_icon || 'fas fa-code'}" aria-hidden="true" style="font-size: 3rem; color: #fff;"></i>`;
+        }
 
-        // Add overlay for hover effect
-        const overlay = document.createElement('div');
-        overlay.classList.add('card__overlay');
+        const primaryUrl = software.url || software.explore_url;
+        if (primaryUrl) {
+            imageContainer.style.cursor = 'pointer';
 
-        const overlayText = document.createElement('div');
-        overlayText.classList.add('card__overlay-text');
-        overlayText.innerHTML = '<i class="fab fa-github" aria-hidden="true" style="margin-right: 0.5rem;"></i>View on GitHub';
-        overlay.appendChild(overlayText);
-        imageContainer.appendChild(overlay);
+            // Add overlay for hover effect
+            const overlay = document.createElement('div');
+            overlay.classList.add('card__overlay');
 
-        // Click handler for image
-        imageContainer.addEventListener('click', () => {
-            window.open(software.url, '_blank');
-        });
+            const overlayText = document.createElement('div');
+            overlayText.classList.add('card__overlay-text');
+            overlayText.innerHTML = software.url
+                ? '<i class="fab fa-github" aria-hidden="true" style="margin-right: 0.5rem;"></i>View on GitHub'
+                : '<i class="fas fa-external-link-alt" aria-hidden="true" style="margin-right: 0.5rem;"></i>Explore';
+            overlay.appendChild(overlayText);
+            imageContainer.appendChild(overlay);
+
+            imageContainer.addEventListener('click', () => {
+                window.open(primaryUrl, '_blank');
+            });
+        }
 
         // Content container
         const contentContainer = document.createElement('div');

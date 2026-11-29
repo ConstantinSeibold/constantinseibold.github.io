@@ -64,19 +64,6 @@
       "description": "Tutorials and workshops I organize, and conferences I attend"
     }
   ],
-  "featured_work": [
-    {
-      "title": "CXAS: Finegrained Anatomy Segmentation in Chest-Radiographs",
-      "description": "The interpretation of chest radiographs (CXR) remains a challenge due to ambiguous overlapping structures such as the lungs, heart, and bones hindering the annotation. To address this, we propose a novel method for extracting fine-grained anatomical structures in CXR using pseudo-labeling of three-dimensional computer tomography (CTs). ",
-      "image": "assets/img/software_thumbnails/paxray.jpg",
-      "links": {
-        "paper": "https://arxiv.org/pdf/2306.03934",
-        "code": "https://github.com/ConstantinSeibold/ChestXRayAnatomySegmentation",
-        "demo": "https://huggingface.co/datasets/cmseibold/PAXRay"
-      },
-      "tags": ["Medical AI", "Computer Vision", "Deep Learning"]
-    }
-  ],
   "contact": {
     "title": "Contact",
     "email": "constantinseibold@gmail.com",
@@ -88,7 +75,7 @@
         "icon": "fab fa-linkedin"
       },
       {
-        "platform": "GitHub", 
+        "platform": "GitHub",
         "url": "https://github.com/ConstantinSeibold",
         "icon": "fab fa-github"
       },
