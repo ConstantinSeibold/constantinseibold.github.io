@@ -15,10 +15,9 @@
             "title": "HeiConnect",
             "publications": [],
             "url": "",
-            "explore_url": "",
+            "explore_url": "https://heiconnect.com",
             "short_description": "HeiConnect is a funding-call discovery and proposal workspace for researchers at Heidelberg. It matches researchers to suitable funding calls, helps find collaboration partners, and supports writing proposals section by section, including bibliography management, figures, pre-flight checks against funder requirements and export to the funder's template.",
-            "software_icon": "",
-            "fallback_icon": "fas fa-hand-holding-usd"
+            "software_icon": "assets/img/software_thumbnails/heiconnect.jpg"
         },
         {
             "title": "Spacewalker",
