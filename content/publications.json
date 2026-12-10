@@ -1659,6 +1659,84 @@
                 "Diverse Annotation Types"
             ],
             "abstract": "The invention relates to a computer implemented method for training a machine learning model for semantic image segmentation, the method comprising: obtaining training images collectively containing at least three different types of annotations, and training the machine learning model using a loss function, wherein the formulation of the loss function at at least one pixel depends on the types of annotations at the pixel and on the types of annotations within each batch. The invention also relates to a computer implemented method for semantic segmentation making use of the trained machine learning model, and to corresponding systems, computer programs and computer readable media."
+        },
+        {
+            "title": "A Comparative Analysis of Decision-Level Fusion for Multimodal Driver Behaviour Understanding",
+            "authors": [
+                "Alina Roitberg",
+                "Kunyu Peng",
+                "Zdravko Marinov",
+                "Constantin Seibold",
+                "David Schneider",
+                "Rainer Stiefelhagen"
+            ],
+            "venue": "IEEE IV",
+            "conference": "conference",
+            "image": "assets/img/thumbnails/a_comparative_analysis_of_decision_level_fusion_for_multimodal_driver_behaviour_.jpg",
+            "arxivLink": "https://arxiv.org/abs/2204.04734",
+            "codeLink": "",
+            "paperLink": "",
+            "dataLink": "",
+            "award": "",
+            "date": "2022",
+            "tags": [
+                "Driver Behaviour",
+                "Multimodal Fusion",
+                "Action Recognition"
+            ],
+            "abstract": "Visual recognition inside the vehicle cabin leads to safer driving and more intuitive human-vehicle interaction but such systems face substantial obstacles as they need to capture different granularities of driver behaviour while dealing with highly limited body visibility and changing illumination. Multimodal recognition mitigates a number of such issues: prediction outcomes of different sensors complement each other due to different modality-specific strengths and weaknesses. While several late fusion methods have been considered in previously published frameworks, they constantly feature different architecture backbones and building blocks making it very hard to isolate the role of the chosen late fusion strategy itself. This paper presents an empirical evaluation of different paradigms for decision-level late fusion in video-based driver observation. We compare seven different mechanisms for joining the results of single-modal classifiers which have been both popular, (e.g. score averaging) and not yet considered (e.g. rank-level fusion) in the context of driver observation evaluating them based on different criteria and benchmark settings. This is the first systematic study of strategies for fusing outcomes of multimodal predictors inside the vehicles, conducted with the goal to provide guidance for fusion scheme selection."
+        },
+        {
+            "title": "Semantic Landmark Detection in Chest Radiograph",
+            "authors": [
+                "Constantin Seibold",
+                "Nils Havemann",
+                "David Vinu",
+                "Matthias A. Fink"
+            ],
+            "venue": "",
+            "conference": "",
+            "image": "assets/img/thumbnails/semantic_landmark_detection_in_chest_radiograph.jpg",
+            "arxivLink": "https://arxiv.org/abs/2611.40091",
+            "codeLink": "",
+            "paperLink": "",
+            "dataLink": "",
+            "award": "",
+            "date": "2026",
+            "tags": [
+                "Landmark Detection",
+                "Key-point Detection",
+                "Benchmark",
+                "Chest X-ray"
+            ],
+            "abstract": "Quantitative chest radiograph (CXR) readouts such as the cardio-thoracic ratio, costophrenic angles or device-tip positions are defined by anatomical landmarks, yet there currently is no agreed set of named CXR landmarks and no annotated reference to evaluate them. We compile a list of 317 candidate landmarks from the clinical literature, each defined by a geometric rule on anatomy masks. Two reviewers with a medical background curate it independently, followed by a board-certified radiologist deciding the final taxonomy of 132 landmarks. Projecting the rules onto the masks of CT-derived PAXRay++ yields silver training labels for automated keypoint prediction. We release a double-read gold set on real CXRs with per-landmark inter-reader tolerances. Since every landmark is typically defined by the interplay of anatomical structures, we investigate whether segmentation and landmark detection should be learned together. Under a shared RAD-DINO encoder, adding mask supervision to a heatmap detector improves landmark OKS-AP by 0.7 [0.5, 0.9] at a segmentation cost of 0.7 AP, whereas instance-first joint models (Mask R-CNN, query-based) fall below the landmark-only detector. On real CXRs, direct prediction exceeds rules on predicted masks by 6.8 [2.5, 10.2] OKS-AP, and diagnostic criteria measured on the landmarks exceed the same criteria on CXAS masks by 0.08-0.45 mean AUROC."
+        },
+        {
+            "title": "Radiological Report Generation as Grounded Set Prediction",
+            "authors": [
+                "Constantin Seibold",
+                "Alexander Jaus",
+                "David Vinu",
+                "Nils Havemann",
+                "Alina Roitberg",
+                "Matthias A. Fink"
+            ],
+            "venue": "",
+            "conference": "",
+            "image": "assets/img/thumbnails/radiological_report_generation_as_grounded_set_prediction.jpg",
+            "arxivLink": "https://arxiv.org/abs/2611.40339",
+            "codeLink": "",
+            "paperLink": "",
+            "dataLink": "",
+            "award": "",
+            "date": "2026",
+            "tags": [
+                "Report Generation",
+                "Grounding",
+                "Set Prediction",
+                "Chest X-ray"
+            ],
+            "abstract": "Vision-language models have made next-token prediction the de-facto standard for medical report generation. But should identifying medical findings and writing a well-formulated text be treated as the same task? Instead, we argue that writing a report requires only an explicit set of medical findings, whose recognition can be separated from language generation. This allows us to evaluate and improve the accuracy of medical findings independently of report generation and trace them back to the image. We therefore revisit medical report generation as a set prediction problem and introduce CheXTR, a framework which predicts medical findings as a set of instances, each with a name, anatomical location, and attributes. A small resolver merges redundant finding predictions within one or multiple radiograph views. The final set can be inspected on its own or passed to an exchangeable report writer, e.g., a fixed template or a language model. With a fixed template, only 110M parameters and 0.17M radiograph-report training pairs, CheXTR achieves higher clinical efficacy scores than report generators with up to 85 times its parameters and seven times its training data, whereas using a 2B language model as writer leads to competitive writing quality while maintaining this lead. Through its set predictor, CheXTR also localises the reported findings more accurately on radiologist boxes than grounded report generators. Code and models will be made public."
         }
     ]
 }

@@ -64,17 +64,19 @@
 
 31. *Detailed Annotations of Chest X-Rays via CT Projection for Report Understanding*,  **_Constantin Seibold_** , Simon Reiß, Saquib Sarfraz, Matthias A Fink, Victoria Mayer, Jan Sellner, Moon Sung Kim, Klaus H Maier-Hein, Jens Kleesiek, Rainer Stiefelhagen, BMVC, 2022, [[Paper]](https://arxiv.org/pdf/2210.03416)
 
-32. *Every annotation counts: Multi-label deep supervision for medical image segmentation*, Simon Reiß,  **_Constantin Seibold_** , Alexander Freytag, Erik Rodner, Rainer Stiefelhagen, CVPR, 2021, [[Paper]](https://arxiv.org/abs/2104.13243)
+32. *A Comparative Analysis of Decision-Level Fusion for Multimodal Driver Behaviour Understanding*, Alina Roitberg, Kunyu Peng, Zdravko Marinov,  **_Constantin Seibold_** , David Schneider, Rainer Stiefelhagen, IEEE IV, 2022, [[Paper]](https://arxiv.org/abs/2204.04734)
 
-33. *Prediction of low-keV monochromatic images from polyenergetic CT scans for improved automatic detection of pulmonary embolism*,  **_Constantin Seibold_** , Matthias A Fink, Charlotte Goos, Hans-Ulrich Kauczor, Heinz-Peter Schlemmer, Rainer Stiefelhagen, Jens Kleesiek, ISBI, 2021, [[Paper]](https://arxiv.org/abs/2102.01445)
+33. *Every annotation counts: Multi-label deep supervision for medical image segmentation*, Simon Reiß,  **_Constantin Seibold_** , Alexander Freytag, Erik Rodner, Rainer Stiefelhagen, CVPR, 2021, [[Paper]](https://arxiv.org/abs/2104.13243)
 
-34. *Pose2Drone: A Skeleton-Pose-based Framework for Human-Drone Interaction*, Zdravko Marinov, Stanka Vasileva, Qing Wang,  **_Constantin Seibold_** , Jiaming Zhang, Rainer Stiefelhagen, EUSIPCO, 2021, [[Paper]](https://arxiv.org/abs/2105.13204)
+34. *Prediction of low-keV monochromatic images from polyenergetic CT scans for improved automatic detection of pulmonary embolism*,  **_Constantin Seibold_** , Matthias A Fink, Charlotte Goos, Hans-Ulrich Kauczor, Heinz-Peter Schlemmer, Rainer Stiefelhagen, Jens Kleesiek, ISBI, 2021, [[Paper]](https://arxiv.org/abs/2102.01445)
 
-35. *Let's Play for Action: Recognizing Activities of Daily Living by Learning from Life Simulation Video Games*, Alina Roitberg, David Schneider, Aulia Djamal,  **_Constantin Seibold_** , Simon Reiß, Rainer Stiefelhagen, IROS, 2021, [[Paper]](https://arxiv.org/abs/2107.05617)
+35. *Pose2Drone: A Skeleton-Pose-based Framework for Human-Drone Interaction*, Zdravko Marinov, Stanka Vasileva, Qing Wang,  **_Constantin Seibold_** , Jiaming Zhang, Rainer Stiefelhagen, EUSIPCO, 2021, [[Paper]](https://arxiv.org/abs/2105.13204)
 
-36. *Self-Guided Multiple Instance Learning for Weakly Supervised Thoracic Disease Classification and Localization in Chest Radiographs*,  **_Constantin Seibold_** , Jens Kleesiek, Heinz-Peter Schlemmer, Rainer Stiefelhagen, ACCV, 2020, [[Paper]](https://arxiv.org/abs/2010.00127)
+36. *Let's Play for Action: Recognizing Activities of Daily Living by Learning from Life Simulation Video Games*, Alina Roitberg, David Schneider, Aulia Djamal,  **_Constantin Seibold_** , Simon Reiß, Rainer Stiefelhagen, IROS, 2021, [[Paper]](https://arxiv.org/abs/2107.05617)
 
-37. *Content and Colour Distillation for Learning Image Translations with the Spatial Profile Loss*, Saquib Sarfraz,  **_Constantin Seibold_** , Haroon Khalid, Rainer Stiefelhagen, BMVC, 2019 [Best Industry Paper], [[Paper]](https://arxiv.org/pdf/1908.00274)
+37. *Self-Guided Multiple Instance Learning for Weakly Supervised Thoracic Disease Classification and Localization in Chest Radiographs*,  **_Constantin Seibold_** , Jens Kleesiek, Heinz-Peter Schlemmer, Rainer Stiefelhagen, ACCV, 2020, [[Paper]](https://arxiv.org/abs/2010.00127)
+
+38. *Content and Colour Distillation for Learning Image Translations with the Spatial Profile Loss*, Saquib Sarfraz,  **_Constantin Seibold_** , Haroon Khalid, Rainer Stiefelhagen, BMVC, 2019 [Best Industry Paper], [[Paper]](https://arxiv.org/pdf/1908.00274)
 
 ## Journal Publications
 
@@ -112,11 +114,15 @@
 
 ## Preprints
 
-1. *Foreign object segmentation in chest x-rays through anatomy-guided shape insertion*,  **_Constantin Seibold_** , Hamza Kalisch, Lukas Heine, Simon Reiß, Jens Kleesiek, Pre-Print, 2025, [[Paper]](https://arxiv.org/abs/2501.12022)
+1. *Semantic Landmark Detection in Chest Radiograph*,  **_Constantin Seibold_** , Nils Havemann, David Vinu, Matthias A. Fink, Pre-Print, 2026, [[Paper]](https://arxiv.org/abs/2611.40091)
 
-2. *Automatic Fine-grained Segmentation-assisted Report Generation*, Frederic Jonske,  **_Constantin Seibold_** , Osman Alperen Koraş, Fin Bahnsen, Marie Bauer, Amin Dada, Hamza Kalisch, Anton Schily, Jens Kleesiek, Pre-Print, 2025, [[Paper]](https://arxiv.org/abs/2507.16623)
+2. *Radiological Report Generation as Grounded Set Prediction*,  **_Constantin Seibold_** , Alexander Jaus, David Vinu, Nils Havemann, Alina Roitberg, Matthias A. Fink, Pre-Print, 2026, [[Paper]](https://arxiv.org/abs/2611.40339)
 
-3. *Towards Synthetic Data Generation for Improved Pain Recognition in Videos under Patient Constraints*, Jonas Nasimzada, Jens Kleesiek, Ken Herrmann, Alina Roitberg,  **_Constantin Seibold_** , Pre-Print, 2024, [[Paper]](https://arxiv.org/abs/2409.16382)
+3. *Foreign object segmentation in chest x-rays through anatomy-guided shape insertion*,  **_Constantin Seibold_** , Hamza Kalisch, Lukas Heine, Simon Reiß, Jens Kleesiek, Pre-Print, 2025, [[Paper]](https://arxiv.org/abs/2501.12022)
+
+4. *Automatic Fine-grained Segmentation-assisted Report Generation*, Frederic Jonske,  **_Constantin Seibold_** , Osman Alperen Koraş, Fin Bahnsen, Marie Bauer, Amin Dada, Hamza Kalisch, Anton Schily, Jens Kleesiek, Pre-Print, 2025, [[Paper]](https://arxiv.org/abs/2507.16623)
+
+5. *Towards Synthetic Data Generation for Improved Pain Recognition in Videos under Patient Constraints*, Jonas Nasimzada, Jens Kleesiek, Ken Herrmann, Alina Roitberg,  **_Constantin Seibold_** , Pre-Print, 2024, [[Paper]](https://arxiv.org/abs/2409.16382)
 
 ## Patents
 
