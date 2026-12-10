@@ -196,6 +196,24 @@
     "title": "Invited Talks & Presentations",
     "entries": [
       {
+        "title": "AI in Radiology – From Medical Data to Actionable Knowledge",
+        "event": "Colloquium, Institute of Computational Linguistics, Heidelberg University",
+        "location": "Heidelberg, Germany",
+        "date": "December 9, 2026",
+        "type": "invited talk",
+        "link": "https://www.cl.uni-heidelberg.de/colloquium/",
+        "description": "Talk following medical data from the hospital archive to a clinical decision: what can be shared without exposing the patient, how report language can be tied to what is visible in the image, and how to tell whether a system helps the people who read its output."
+      },
+      {
+        "title": "HeiConnect",
+        "event": "Heidelberg Institute of Global Health (HIGH)",
+        "location": "Heidelberg, Germany",
+        "date": "December 7, 2026",
+        "type": "invited talk",
+        "link": "https://heiconnect.com",
+        "description": "Invited talk presenting HeiConnect – a website for discovering funding calls and drafting research proposals."
+      },
+      {
         "title": "Panel: Language Model Reliability & Safety",
         "event": "KAIST @ ICML 2026",
         "location": "Seoul, Korea",

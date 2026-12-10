@@ -1,6 +1,30 @@
 {
   "news": [
     {
+      "id": "cl-colloquium-heidelberg-2026",
+      "title": "Talk at the Heidelberg Computational Linguistics Colloquium",
+      "date": "2026-12-09",
+      "type": "presentation",
+      "description": "Gave the talk \"AI in Radiology – From Medical Data to Actionable Knowledge\" in the colloquium of the Institute of Computational Linguistics at Heidelberg University.",
+      "link": "https://www.cl.uni-heidelberg.de/colloquium/",
+      "image": "assets/img/icons/Ruprecht-Karls-Universität_Heidelberg_Logo.svg.png",
+      "tags": ["invited-talk", "computational-linguistics", "radiology"],
+      "homepage": true,
+      "expires": "2027-01-31"
+    },
+    {
+      "id": "high-heiconnect-talk-2026",
+      "title": "Invited Talk on HeiConnect at HIGH",
+      "date": "2026-12-07",
+      "type": "presentation",
+      "description": "Gave an invited talk at the Heidelberg Institute of Global Health (HIGH) presenting HeiConnect – a website for discovering funding calls and drafting research proposals.",
+      "link": "https://heiconnect.com",
+      "image": "assets/img/software_thumbnails/heiconnect.jpg",
+      "tags": ["invited-talk", "heiconnect", "global-health"],
+      "homepage": true,
+      "expires": "2027-01-31"
+    },
+    {
       "id": "neurips-2026-top-reviewer",
       "title": "Top Reviewer at NeurIPS 2026",
       "date": "2026-10-08",
