@@ -18,7 +18,7 @@
         },
         {
             "title": "PAXRay(++)",
-            "publications": ["https://bmvc2022.mpi-inf.mpg.de/58/","https://arxiv.org/abs/2306.03934"],
+            "publications": ["https://arxiv.org/abs/2210.03416","https://arxiv.org/abs/2306.03934"],
             "url": "https://github.com/ConstantinSeibold/ChestXRayAnatomySegmentation/tree/main/cxas",
             "explore_url": "paxray.html",
             "short_description": "We created a large-scale dataset of 10,021 thoracic CTs, encompassing 157 labels, and applied an ensemble of 3D anatomy segmentation models to extract anatomical pseudo-labels. These labels were projected onto a two-dimensional plane, resembling CXR, enabling the training of detailed semantic segmentation models without any manual annotation effort.",

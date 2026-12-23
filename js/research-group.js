@@ -15,7 +15,11 @@ document.addEventListener('DOMContentLoaded', function () {
             // Populate research areas
             const researchAreasContainer = document.getElementById('research-areas-container');
             researchAreasContainer.innerHTML = '';
-            groupData.research_areas.forEach(area => {
+            const researchAreas = groupData.research_areas || [];
+            if (researchAreas.length === 0) {
+                researchAreasContainer.closest('.section').style.display = 'none';
+            }
+            researchAreas.forEach(area => {
                 const areaCard = document.createElement('div');
                 areaCard.className = 'card';
                 areaCard.innerHTML = `
@@ -72,6 +76,7 @@ document.addEventListener('DOMContentLoaded', function () {
 
             // Populate facilities
             const facilitiesContainer = document.getElementById('facilities-container');
+            const equipment = groupData.facilities.equipment || [];
             facilitiesContainer.innerHTML = `
                 <div class="facility-section">
                     <h5>
@@ -80,15 +85,15 @@ document.addEventListener('DOMContentLoaded', function () {
                     </h5>
                     <p>${groupData.facilities.location}</p>
                 </div>
-                <div class="facility-section">
+                ${equipment.length > 0 ? `<div class="facility-section">
                     <h5>
                         <i class="fas fa-cogs" aria-hidden="true"></i>
                         Equipment
                     </h5>
                     <ul>
-                        ${groupData.facilities.equipment.map(item => `<li>${item}</li>`).join('')}
+                        ${equipment.map(item => `<li>${item}</li>`).join('')}
                     </ul>
-                </div>
+                </div>` : ''}
             `;
 
             // Populate collaborations

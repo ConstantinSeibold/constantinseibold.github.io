@@ -492,10 +492,16 @@ a:hover {
     font-size: 2.5rem;
   }
   
+  .nav-content {
+    height: auto;
+    min-height: 64px;
+    padding: var(--space-sm) 0;
+  }
+
   .nav-links {
     flex-wrap: wrap;
     justify-content: center;
-    gap: var(--space-md);
+    gap: var(--space-xs);
   }
   
   .card-grid-2,
@@ -684,6 +690,7 @@ a:hover {
   gap: var(--space-sm);
   flex-wrap: wrap;
   margin-top: auto;
+  align-items: center;
 }
 
 .card__featured-image {
@@ -749,6 +756,7 @@ a:hover {
    ======================================== */
 
 .badge-type {
+  background: var(--color-secondary);
   display: inline-block;
   color: white;
   padding: 0.25rem 0.5rem;

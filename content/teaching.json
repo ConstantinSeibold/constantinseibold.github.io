@@ -27,13 +27,13 @@
           {
             "title": "Deep Learning for Computer Vision II: Advanced Topics",
             "period": "2020-2022",
-            "link": "https://cvhci.anthropomatik.kit.edu/600_2169.php",
+            "link": "https://cvhci.iar.kit.edu/600_2169.php",
             "type": "lecture"
           },
           {
             "title": "Practical Course Computer Vision for Human-Computer Interaction",
             "period": "2020-2022",
-            "link": "https://cvhci.anthropomatik.kit.edu/600_2119.php",
+            "link": "https://cvhci.iar.kit.edu/600_2119.php",
             "type": "practical",
             "award": {
               "title": "Best Practical Course",
@@ -82,25 +82,25 @@
         "title": "Unsupervised Image Enhancement Using Generative and Denoising Model",
         "student": "Thi Hoai Phuong Nguyen",
         "year": "2021",
-        "link": "https://cvhci.anthropomatik.kit.edu/809_2102.php"
+        "link": "https://cvhci.iar.kit.edu/809_2102.php"
       },
       {
         "title": "Collective Confidence Maps for Foreign Object Detection in X-Ray Images with Limited Data",
         "student": "Philipp Albrecht",
         "year": "2023",
-        "link": "https://cvhci.anthropomatik.kit.edu/809_2413.php"
+        "link": "https://cvhci.iar.kit.edu/809_2413.php"
       },
       {
         "title": "Simulation of Photo-Realistic Chest X-Rays from Chest CTs through the Use of Image-to-Image Translation",
         "student": "Di Wen",
         "year": "2023",
-        "link": "https://cvhci.anthropomatik.kit.edu/809_2375.php"
+        "link": "https://cvhci.iar.kit.edu/809_2375.php"
       },
       {
         "title": "Anatomische Segmentierung zur verbesserten Erkennung von Knochenläsionen",
         "student": "Rene Chlebecec",
         "year": "2024",
-        "link": "https://cvhci.anthropomatik.kit.edu/809_2576.php"
+        "link": "https://cvhci.iar.kit.edu/809_2576.php"
       }
     ],
     "bachelor_theses": [
@@ -108,14 +108,14 @@
         "title": "Prediction of Monoenergetic Image Sets and the Z-Effective Map Based on the Acquired Arterial Phase",
         "student": "Charlotte Goos",
         "year": "2021",
-        "link": "https://cvhci.anthropomatik.kit.edu/publications_2129.php",
+        "link": "https://cvhci.iar.kit.edu/publications_2129.php",
         "publication_link": "https://arxiv.org/pdf/2102.01445"
       },
       {
         "title": "Cobb Angle Measurement via Neural Networks",
         "student": "Svenja Mahler",
         "year": "2024",
-        "link": "https://cvhci.anthropomatik.kit.edu/publications_2564.php"
+        "link": "https://cvhci.iar.kit.edu/publications_2564.php"
       },
       {
         "title": "Domain Adaptation Methods for Emotion and Pain Recognition via Video Games",

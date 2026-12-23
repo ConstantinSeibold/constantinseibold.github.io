@@ -105,8 +105,10 @@ document.addEventListener('DOMContentLoaded', function () {
             awardDiv.classList.add('entry-item', 'entry-item--award');
 
             awardDiv.innerHTML = `
-                <div class="entry-title">${award.title}</div>
-                <div class="entry-subtitle" style="font-size: 0.9rem;">${award.organization}, ${award.year}</div>
+                <div class="entry-content">
+                    <div class="entry-title">${award.title}</div>
+                    <div class="entry-subtitle" style="font-size: 0.9rem;">${award.organization}, ${award.year}</div>
+                </div>
             `;
 
             container.appendChild(awardDiv);
@@ -139,7 +141,7 @@ document.addEventListener('DOMContentLoaded', function () {
                 grantHTML += `<a href="${grant.link}" target="_blank" class="publication-link">Learn More</a>`;
             }
 
-            grantDiv.innerHTML = grantHTML;
+            grantDiv.innerHTML = `<div class="entry-content">${grantHTML}</div>`;
             container.appendChild(grantDiv);
         });
     }
@@ -165,14 +167,14 @@ document.addEventListener('DOMContentLoaded', function () {
                 talkHTML += `<div class="entry-description" style="line-height: 1.5; margin-bottom: 0.75rem;">${talk.description}</div>`;
             }
 
-            const typeClass = 'badge-type--' + talk.type.replace('_', '-');
+            const typeClass = 'badge-type--' + talk.type.replace(/[_ ]/g, '-');
             talkHTML += `<span class="badge-type ${typeClass}">${talk.type.replace('_', ' ')}</span>`;
 
             if (talk.link) {
                 talkHTML += `<a href="${talk.link}" target="_blank" class="publication-link" style="margin-left: 0.5rem;">View Event</a>`;
             }
 
-            talkDiv.innerHTML = talkHTML;
+            talkDiv.innerHTML = `<div class="entry-content">${talkHTML}</div>`;
             container.appendChild(talkDiv);
         });
     }
@@ -206,14 +208,14 @@ document.addEventListener('DOMContentLoaded', function () {
                 engagementHTML += `<div class="entry-detail"><strong>Journals/Conferences:</strong> ${engagement.journals.join(', ')}</div>`;
             }
 
-            const typeClass = 'badge-type--' + engagement.type;
+            const typeClass = 'badge-type--' + engagement.type.replace(/[_ ]/g, '-');
             engagementHTML += `<span class="badge-type badge-type--capitalize ${typeClass}">${engagement.type}</span>`;
 
             if (engagement.link) {
                 engagementHTML += `<a href="${engagement.link}" target="_blank" class="publication-link" style="margin-left: 0.5rem;">Learn More</a>`;
             }
 
-            engagementDiv.innerHTML = engagementHTML;
+            engagementDiv.innerHTML = `<div class="entry-content">${engagementHTML}</div>`;
             container.appendChild(engagementDiv);
         });
     }

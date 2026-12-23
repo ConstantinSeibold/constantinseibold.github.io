@@ -72,6 +72,22 @@ document.addEventListener('DOMContentLoaded', function () {
         const linksContainer = document.createElement('div');
         linksContainer.classList.add('card__links');
 
+        // Explore Link
+        if (dataset.explore_url) {
+            const exploreLink = document.createElement('a');
+            exploreLink.classList.add('btn', 'btn-primary', 'btn--sm');
+            exploreLink.href = dataset.explore_url;
+            exploreLink.target = '_blank';
+            exploreLink.textContent = 'Explore Dataset';
+
+            // Prevent card click when clicking explore button
+            exploreLink.addEventListener('click', function(e) {
+                e.stopPropagation();
+            });
+
+            linksContainer.appendChild(exploreLink);
+        }
+
         // Publication Links
         if (dataset.publications && dataset.publications.length > 0) {
             dataset.publications.forEach((publication, index) => {
@@ -83,24 +99,6 @@ document.addEventListener('DOMContentLoaded', function () {
                 pubLink.style.fontSize = '0.875rem';
                 linksContainer.appendChild(pubLink);
             });
-        }
-
-        // Explore Link
-        if (dataset.explore_url) {
-            const exploreLink = document.createElement('a');
-            exploreLink.classList.add('btn', 'btn-primary', 'btn--sm');
-            exploreLink.href = dataset.explore_url;
-            exploreLink.target = '_blank';
-            exploreLink.textContent = 'Explore Dataset';
-            exploreLink.style.marginTop = 'var(--space-md)';
-            exploreLink.style.alignSelf = 'flex-start';
-
-            // Prevent card click when clicking explore button
-            exploreLink.addEventListener('click', function(e) {
-                e.stopPropagation();
-            });
-
-            contentContainer.appendChild(exploreLink);
         }
 
         // Assemble the content container
