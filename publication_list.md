@@ -2,7 +2,7 @@
 
 ## Conference Publications
 
-1. *Good Enough: Is it Worth Improving your Label Quality?*, Alexander Jaus, Zdravko Marinov,  **_Constantin Seibold_** , Simon Reiß, Jens Kleesiek, Rainer Stiefelhagen, MICCAI, 2026, [[Paper]](https://arxiv.org/abs/2505.20928)
+1. *Good Enough? An Investigation on the Impact of Label Quality in Large-Scale Medical Datasets*, Alexander Jaus, Zdravko Marinov,  **_Constantin Seibold_** , Simon Reiß, Jiale Wei, Jens Kleesiek, Rainer Stiefelhagen, MICCAI, 2026, [[Paper]](https://arxiv.org/abs/2505.20928)
 
 2. *Region-Normalized DPO for Medical Image Segmentation under Noisy Judges*, Hamza Kalisch,  **_Constantin Seibold_** , Jens Kleesiek, Ken Herrmann, Frederic Jonske, NeurIPS, 2026, [[Paper]](https://arxiv.org/abs/2601.23222)
 
